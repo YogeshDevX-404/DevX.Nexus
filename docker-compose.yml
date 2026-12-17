@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: devxnexus
+      POSTGRES_USER: devxnexus
+      POSTGRES_PASSWORD: devxnexus
+    ports:
+      - "5432:5432"
+    volumes:
+      - devxnexus_postgres:/var/lib/postgresql/data
+
+volumes:
+  devxnexus_postgres:

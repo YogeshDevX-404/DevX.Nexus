@@ -1,0 +1,18 @@
+{
+  "name": "devx-nexus",
+  "private": true,
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev": "npm run dev -w server & npm run dev -w client",
+    "build": "npm run build -w server && npm run build -w client",
+    "test": "npm run test -w server && npm run test -w client",
+    "lint": "npm run lint -w server && npm run lint -w client",
+    "db:up": "npm run db:up -w server",
+    "db:down": "npm run db:down -w server",
+    "db:status": "npm run db:status -w server",
+    "format:check": "npm run format:check -w server && npm run format:check -w client"
+  },
+  "engines": {
+    "node": ">=20 <21"
+  }
+}

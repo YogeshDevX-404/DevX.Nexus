@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS stock_movements;
+DROP TABLE IF EXISTS invoice_tax_lines;
+DROP TABLE IF EXISTS invoice_items;
+DROP TABLE IF EXISTS invoices;
+DROP TABLE IF EXISTS sequences;
+DROP TABLE IF EXISTS products;
+DROP TABLE IF EXISTS customers;
+DROP TABLE IF EXISTS company_settings;
+DROP TABLE IF EXISTS users;
